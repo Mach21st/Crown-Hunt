@@ -6,6 +6,8 @@
 
 Windows desktop · 9 languages · No Steam login required
 
+[**Download for Windows x64**](https://github.com/Mach21st/crown-hunt/releases/download/v1.4.3/9-Kings-Crown-Hunt-Desktop-1.4.3-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/crown-hunt/releases/tag/v1.4.3)
+
 </div>
 
 ### Your next run, mapped out
