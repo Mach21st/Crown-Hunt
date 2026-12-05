@@ -6,7 +6,9 @@
 
 Windows desktop · 9 languages · No Steam login required
 
-[**Download for Windows x64**](https://github.com/Mach21st/crown-hunt/releases/download/v1.4.3/9-Kings-Crown-Hunt-Desktop-1.4.3-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/crown-hunt/releases/tag/v1.4.3)
+[**Download v1.4.4 for Windows x64**](https://github.com/Mach21st/Crown-Hunt/releases/download/v1.4.4/9-Kings-Crown-Hunt-Desktop-1.4.4-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/Crown-Hunt/releases/tag/v1.4.4)
+
+**New in 1.4.4:** Rainbow tab, Jack of Rainbows quests, and new achievement routes. 🌈
 
 </div>
 
