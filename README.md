@@ -16,7 +16,7 @@ Windows desktop · 9 languages · No Steam login required
 
 - **Track the crown:** See which Steam achievements are done, which are left, and where to start 👑
 - **Plan a run:** Crown Hunt recommends a king and compatible goals from the achievements you still need 🎯
-- **Keep it local:** Reads the Steam cache on your PC 💻 No account connection, no uploads, no changes to 9 Kings 🔒
+- **Keep it local:** Reads the Steam cache on your PC, No account connection, no uploads, no changes to 9 Kings 🔒
 
 ### Screenshots
 
