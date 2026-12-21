@@ -8,7 +8,7 @@ Windows desktop · 9 languages · No Steam login required
 
 [**Download v1.4.6 for Windows x64**](https://github.com/Mach21st/Crown-Hunt/releases/download/v1.4.6/Crown-Hunt-1.4.6-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/Crown-Hunt/releases/tag/v1.4.6)
 
-**New in 1.4.6:** Track King of Kings one king at a time.
+**New in 1.4.6:** Track King of Kings one king at a time 👑
 
 </div>
 
