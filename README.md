@@ -6,9 +6,9 @@
 
 Windows desktop · 9 languages · No Steam login required
 
-[**Download v1.4.5 for Windows x64**](https://github.com/Mach21st/Crown-Hunt/releases/download/v1.4.5/9-Kings-Crown-Hunt-1.4.5-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/Crown-Hunt/releases/tag/v1.4.5)
+[**Download v1.4.6 for Windows x64**](https://github.com/Mach21st/Crown-Hunt/releases/download/v1.4.6/Crown-Hunt-1.4.6-Windows-x64.zip) · [Release notes](https://github.com/Mach21st/Crown-Hunt/releases/tag/v1.4.6)
 
-**New in 1.4.5: A small quality-of-life patch** ✨ Crown Hunt remembers your language and last view, and sidebar counts follow the active filter 🔢
+**New in 1.4.6:** Track King of Kings one king at a time.
 
 </div>
 
@@ -16,7 +16,7 @@ Windows desktop · 9 languages · No Steam login required
 
 - **Track the crown:** See which Steam achievements are done, which are left, and where to start 👑
 - **Plan a run:** Crown Hunt recommends a king and compatible goals from the achievements you still need 🎯
-- **Keep it local:** Reads the Steam cache on your PC, No account connection, no uploads, no changes to 9 Kings 🔒
+- **Keep it local:** Reads your Steam cache and 9 Kings save on your PC. No account connection, no uploads, no changes to the game 🔒
 
 ### Screenshots
 
